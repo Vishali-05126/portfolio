@@ -1,0 +1,244 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Vishali P. — Computer Science undergraduate, software engineering, DSA and full-stack development portfolio." />
+  <meta name="theme-color" content="#090e1a" />
+  <title>Vishali P. | Software Engineering Portfolio</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css?v=20261212-cinematic4" />
+  <script src="https://unpkg.com/lucide@latest"></script>
+</head>
+<body>
+  <div class="motion-loader" aria-hidden="true">
+    <div class="loader-mark"><span>VP</span></div>
+    <div class="loader-line"><i></i></div>
+  </div>
+  <canvas class="motion-canvas" id="motionCanvas" aria-hidden="true"></canvas>
+  <div class="cursor-dot" aria-hidden="true"></div>
+  <div class="cursor-ring" aria-hidden="true"></div>
+  <div class="scroll-progress" id="scrollProgress"></div>
+  <header class="site-header">
+    <nav class="nav container" aria-label="Main navigation">
+      <a class="brand" href="#home">VISHALI<span>.</span></a>
+      <button class="theme-toggle" id="themeToggle" type="button" aria-label="Switch to light theme">
+        <i data-lucide="moon"></i>
+      </button>
+      <div class="nav-links" id="navLinks">
+        <a href="#home" aria-label="Home" title="Home"><i data-lucide="house"></i><span>Home</span></a>
+        <a href="#about" aria-label="About" title="About"><i data-lucide="user-round"></i><span>About</span></a>
+        <a href="#skills" aria-label="Skills" title="Skills"><i data-lucide="sparkles"></i><span>Skills</span></a>
+        <a href="#projects" aria-label="Projects" title="Projects"><i data-lucide="briefcase-business"></i><span>Projects</span></a>
+        <a href="#contact" aria-label="Contact" title="Contact"><i data-lucide="message-circle"></i><span>Contact</span></a>
+        <button class="dock-more" id="moreToggle" type="button" aria-label="More sections" aria-expanded="false" aria-controls="moreLinks"><i data-lucide="ellipsis"></i></button>
+      </div>
+      <div class="more-links" id="moreLinks" hidden>
+        <a href="#experience">Experience</a>
+        <a href="#achievements">Achievements</a>
+        <a href="#certifications">Certifications</a>
+        <a href="#education">Education</a>
+      </div>
+    </nav>
+  </header>
+
+  <main>
+    <section class="hero section container" id="home">
+      <div class="hero-copy reveal">
+        <p class="eyebrow"><span class="status-dot"></span> COMPUTER SCIENCE UNDERGRADUATE · CHENNAI, INDIA</p>
+        <h1><span class="hero-line">Hi, I'm <span class="gradient-text">Vishali.</span></span><span class="hero-line">Building thoughtful</span><span class="hero-line">digital experiences.</span></h1>
+        <p class="hero-description">I’m a Computer Science undergraduate focused on software engineering, data structures and algorithms, and full-stack development. I enjoy turning practical problems into useful software solutions.</p>
+        <div class="hero-actions">
+          <a class="button button-primary" href="#projects">Explore my work <i data-lucide="arrow-up-right"></i></a>
+          <a class="button button-secondary" href="resume.pdf" download>Download résumé <i data-lucide="download"></i></a>
+        </div>
+        <div class="social-links">
+          <a href="https://github.com/Vishali-05126" target="_blank" rel="noreferrer"><i data-lucide="code-2"></i> GitHub</a>
+          <a href="https://linkedin.com/in/vishali-p-224bb1314" target="_blank" rel="noreferrer"><i data-lucide="briefcase-business"></i> LinkedIn</a>
+          <a href="mailto:vaishuvishali55@gmail.com"><i data-lucide="mail"></i> Email</a>
+        </div>
+      </div>
+      <div class="hero-visual reveal">
+        <svg class="hero-type-orbit" viewBox="0 0 440 440" aria-hidden="true" focusable="false">
+          <defs><path id="heroOrbitPath" d="M220,220 m-188,0 a188,188 0 1,1 376,0 a188,188 0 1,1 -376,0" /></defs>
+          <text><textPath href="#heroOrbitPath">BUILD WITH INTENT · LEARN IN PUBLIC · SHIP WITH CARE · </textPath></text>
+        </svg>
+        <canvas class="hero-scene-canvas" id="heroSceneCanvas" aria-hidden="true"></canvas>
+        <div class="photo-glow"></div>
+        <div class="photo-frame">
+          <img src="assets/profile.jpg" alt="Portrait of Vishali" onerror="this.style.display='none'; this.nextElementSibling.style.display='grid';">
+          <div class="photo-placeholder"><i data-lucide="user-round"></i><span>Portrait unavailable</span></div>
+        </div>
+        <div class="floating-card card-top"><span class="mini-icon"><i data-lucide="code-2"></i></span><div><strong>Software Development</strong><small>Build · Learn · Improve</small></div></div>
+        <div class="floating-card card-bottom"><span class="mini-icon"><i data-lucide="trophy"></i></span><div><strong>Hackathon Awardee</strong><small>Hack for Humanity</small></div></div>
+      </div>
+      <a class="scroll-cue" href="#about"><span></span> Scroll to explore</a>
+    </section>
+
+    <div class="motion-ticker" role="img" aria-label="Software engineering, full-stack development, artificial intelligence, and creative problem solving">
+      <div class="ticker-track" aria-hidden="true">
+        <span class="ticker-set">SOFTWARE ENGINEERING <i>✳</i> FULL-STACK DEVELOPMENT <i>✳</i> ARTIFICIAL INTELLIGENCE <i>✳</i> CREATIVE PROBLEM SOLVING <i>✳</i> </span>
+        <span class="ticker-set">SOFTWARE ENGINEERING <i>✳</i> FULL-STACK DEVELOPMENT <i>✳</i> ARTIFICIAL INTELLIGENCE <i>✳</i> CREATIVE PROBLEM SOLVING <i>✳</i> </span>
+      </div>
+    </div>
+
+    <section class="metrics container reveal" aria-label="Highlights">
+      <div class="metric"><strong>250<span>+</span></strong><p>LeetCode problems</p></div>
+      <div class="metric"><strong>8.72<span>/10</span></strong><p>Academic CGPA</p></div>
+      <div class="metric"><strong>5+</strong><p>Internship experiences</p></div>
+      <div class="metric"><strong>35</strong><p>Team members led</p></div>
+    </section>
+
+    <section class="section container" id="about">
+      <div class="section-heading reveal"><p class="eyebrow">01 / ABOUT ME</p><h2>Curious by nature.<br><span class="muted-heading">Driven by problem-solving.</span></h2></div>
+      <div class="about-grid">
+        <div class="about-profile reveal">
+          <img src="assets/profile.jpg" alt="Vishali P. in a black blazer" width="1086" height="1450" loading="lazy">
+          <div class="about-profile-caption"><span>Vishali P.</span><small>Computer Science Undergraduate · Chennai, India</small></div>
+        </div>
+        <div class="about-text reveal">
+          <p class="large-copy">I’m pursuing a B.E. in Computer Science and Engineering at Agni College of Technology, Chennai, with an expected graduation year of 2028 and a CGPA of 8.72/10.</p>
+          <p>My foundation includes programming, data structures, algorithms and object-oriented programming. Through internships and projects, I have worked on web applications, backend-oriented solutions and practical AI-powered tools.</p>
+          <p>I have solved 250+ problems on LeetCode and gained experience through internships in web development, data science and mobile app development. I’m seeking opportunities to contribute, keep learning and build reliable applications with meaningful impact.</p>
+        </div>
+        <div class="about-facts reveal">
+          <div class="fact"><span>Education</span><strong>B.E. Computer Science & Engineering</strong></div>
+          <div class="fact"><span>Institution</span><strong>Agni College of Technology</strong></div>
+          <div class="fact"><span>Graduation</span><strong>Expected 2028 · Pre-final year</strong></div>
+          <div class="fact"><span>Languages</span><strong>English · Tamil · Telugu</strong></div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section section-alt" id="skills">
+      <div class="container">
+        <div class="section-heading reveal"><p class="eyebrow">02 / TOOLKIT</p><h2>Skills & technologies</h2><p class="section-intro">Tools and concepts I use to learn, build and solve problems.</p></div>
+        <div class="skills-grid">
+          <article class="skill-card reveal"><div class="skill-icon"><i data-lucide="terminal"></i></div><h3>Programming</h3><div class="tags"><span class="tech-tag" style="--tech-color:#f89820" title="Java"><img src="assets/tech/java.svg" alt="" loading="lazy" decoding="async">Java</span><span class="tech-tag" style="--tech-color:#a8b9cc" title="C"><img src="assets/tech/c.svg" alt="" loading="lazy" decoding="async">C</span><span class="tech-tag" style="--tech-color:#00599c" title="C++"><img src="assets/tech/cplusplus.svg" alt="" loading="lazy" decoding="async">C++</span><span class="tech-tag" style="--tech-color:#3776ab" title="Python"><img src="assets/tech/python.svg" alt="" loading="lazy" decoding="async">Python</span><span class="tech-tag" style="--tech-color:#f7df1e" title="JavaScript"><img src="assets/tech/javascript.svg" alt="" loading="lazy" decoding="async">JavaScript</span></div></article>
+          <article class="skill-card reveal"><div class="skill-icon"><i data-lucide="brain-circuit"></i></div><h3>Computer Science</h3><div class="tags"><span>Data Structures</span><span>Algorithms</span><span>OOP</span><span>Problem Solving</span><span>LeetCode</span></div></article>
+          <article class="skill-card reveal"><div class="skill-icon"><i data-lucide="panels-top-left"></i></div><h3>Web Development</h3><div class="tags"><span class="tech-tag" style="--tech-color:#e34f26" title="HTML5"><img src="assets/tech/html5.svg" alt="" loading="lazy" decoding="async">HTML</span><span class="tech-tag" style="--tech-color:#1572b6" title="CSS3"><img src="assets/tech/css3.svg" alt="" loading="lazy" decoding="async">CSS</span><span class="tech-tag" style="--tech-color:#f7df1e" title="JavaScript"><img src="assets/tech/javascript.svg" alt="" loading="lazy" decoding="async">JavaScript</span><span>Frontend</span><span>Backend</span><span>UI/UX</span></div></article>
+          <article class="skill-card reveal"><div class="skill-icon"><i data-lucide="scan-eye"></i></div><h3>AI & Machine Learning</h3><div class="tags"><span>ML Fundamentals</span><span>Recommendation Systems</span><span class="tech-tag" style="--tech-color:#005ced" title="ONNX"><img src="assets/tech/onnx.svg" alt="" loading="lazy" decoding="async">ONNX Runtime Web</span><span>MobileNetV2</span><span>Computer Vision APIs</span></div></article>
+          <article class="skill-card reveal"><div class="skill-icon"><i data-lucide="database"></i></div><h3>Databases</h3><div class="tags"><span class="tech-tag" style="--tech-color:#4479a1" title="MySQL"><img src="assets/tech/mysql.svg" alt="" loading="lazy" decoding="async">MySQL</span><span>SQL</span></div></article>
+          <article class="skill-card reveal"><div class="skill-icon"><i data-lucide="smartphone"></i></div><h3>Mobile (learning)</h3><div class="tags"><span class="tech-tag" style="--tech-color:#02569b" title="Flutter"><img src="assets/tech/flutter.svg" alt="" loading="lazy" decoding="async">Flutter</span><span class="tech-tag" style="--tech-color:#0175c2" title="Dart"><img src="assets/tech/dart.svg" alt="" loading="lazy" decoding="async">Dart</span></div></article>
+          <article class="skill-card reveal"><div class="skill-icon"><i data-lucide="wrench"></i></div><h3>Tools</h3><div class="tags"><span class="tech-tag" style="--tech-color:#f05032" title="Git"><img src="assets/tech/git.svg" alt="" loading="lazy" decoding="async">Git</span><span class="tech-tag" style="--tech-color:#f0f6fc" title="GitHub"><img src="assets/tech/github.svg" alt="" loading="lazy" decoding="async">GitHub</span><span class="tech-tag" style="--tech-color:#f0f6fc" title="Vercel"><img src="assets/tech/vercel.svg" alt="" loading="lazy" decoding="async">Vercel</span><span class="tech-tag" style="--tech-color:#f24e1e" title="Figma"><img src="assets/tech/figma.svg" alt="" loading="lazy" decoding="async">Figma</span><span class="tech-tag" style="--tech-color:#007acc" title="Visual Studio Code"><img src="assets/tech/vscode.svg" alt="" loading="lazy" decoding="async">VS Code</span></div></article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section container" id="experience">
+      <div class="section-heading reveal"><p class="eyebrow">03 / EXPERIENCE</p><h2>Where I've contributed</h2></div>
+      <div class="timeline">
+        <article class="timeline-item reveal"><div class="timeline-marker"></div><div class="timeline-content"><div class="timeline-top"><div><h3>Data Science Intern & Subordinate Team Lead</h3><p class="company">BigBucks Pvt Ltd · Startup</p></div><span class="date">Jun 2026 – Jun 2026</span></div><ul><li>Developed a smart tourist recommendation system during a one-month Data Science internship.</li><li>Led a 35-member team contributing to the development of Seiyal, the company's service website (ongoing).</li></ul></div></article>
+        <article class="timeline-item reveal"><div class="timeline-marker"></div><div class="timeline-content"><div class="timeline-top"><div><h3>Web Developer Intern & Team Lead</h3><p class="company">Proeduvate</p></div><span class="date">Oct 2025 – May 2026</span></div><ul><li>Developed a QR-based certificate validation website to verify certificate authenticity.</li><li>Coordinated team members and contributed to project development as Team Lead.</li></ul></div></article>
+        <article class="timeline-item reveal"><div class="timeline-marker"></div><div class="timeline-content"><div class="timeline-top"><div><h3>Mobile App Development Intern</h3><p class="company">Skillnexis · Ongoing</p></div><span class="date">Nov 2026 – Jan 2027</span></div><ul><li>Learning Flutter and Dart through practical mobile application assignments.</li><li>Exploring Flutter UI widgets, layouts, navigation and state management.</li></ul></div></article>
+        <article class="timeline-item reveal"><div class="timeline-marker"></div><div class="timeline-content"><div class="timeline-top"><div><h3>Full Stack Development Intern</h3><p class="company">RISE 4.0</p></div><span class="date">Dates to be confirmed</span></div></div></article>
+        <article class="timeline-item reveal"><div class="timeline-marker"></div><div class="timeline-content"><div class="timeline-top"><div><h3>UI/UX Design Intern</h3><p class="company">Big Bucks Innovation</p></div><span class="date">Dec 2 – Dec 31, 2025</span></div><ul><li>Completed a one-month UI/UX internship in offline mode.</li></ul></div></article>
+        <article class="timeline-item reveal"><div class="timeline-marker"></div><div class="timeline-content"><div class="timeline-top"><div><h3>RISE Internship Program · UI/UX Design</h3><p class="company">Tamizhan Skills</p></div><span class="date">Dec 1 – Dec 31, 2025</span></div><ul><li>Completed the RISE Internship Program in UI/UX Design.</li></ul></div></article>
+      </div>
+    </section>
+
+    <section class="section section-alt" id="projects">
+      <div class="container">
+        <div class="section-heading reveal"><p class="eyebrow">04 / SELECTED WORK</p><h2>Projects built to solve problems</h2><p class="section-intro">A selection of applications and prototypes from my development journey.</p></div>
+        <div class="project-story" id="projectStory">
+          <div class="project-showcase">
+            <div class="projects-grid">
+          <article class="project-card featured reveal"><div class="project-number">01</div><div class="project-content"><div class="project-kicker">AI FOR AGRICULTURE · AWARD-WINNING</div><h3>KrishiVseth</h3><p>An offline-first crop disease scanner running MobileNetV2 in the browser through ONNX Runtime Web, with multilingual support for Hindi, Tamil, Telugu, Kannada and Marathi.</p><div class="project-tags"><span>JavaScript</span><span>ONNX Runtime Web</span><span>MobileNetV2</span></div><div class="project-footer"><span class="award-label"><i data-lucide="award"></i> US$1,339 prize · Hack for Humanity</span></div></div><div class="project-art art-agri"><i data-lucide="sprout"></i><span>01</span></div></article>
+          <article class="project-card has-preview reveal"><div class="project-number">02</div><div class="project-content"><div class="project-kicker">FULL-STACK WEB APPLICATION</div><h3>Skill Pilot</h3><p>A Class 12 career-guidance platform featuring surveys, personality assessments, and college and scholarship information.</p><div class="project-tags"><span>Full-Stack</span><span>Career Guidance</span></div><a class="project-link" href="https://skillpilot-ai1.onrender.com" target="_blank" rel="noreferrer">View live project <i data-lucide="arrow-up-right"></i></a></div><figure class="project-preview"><img src="assets/projects/skill-pilot.jpg" alt="Live screenshot of Career Compass AI, the Skill Pilot career guidance website" width="1440" height="900" loading="lazy"><figcaption>Live project <i data-lucide="arrow-up-right"></i></figcaption></figure></article>
+          <article class="project-card has-preview reveal"><div class="project-number">03</div><div class="project-content"><div class="project-kicker">WASTE EXCHANGE MARKETPLACE</div><h3>CircularAI</h3><p>A waste marketplace with bidding, direct buying, exchange offers, buyer and seller dashboards, and an AI Studio prototype for waste-image analysis.</p><div class="project-tags"><span>Vercel</span><span>Google Maps</span><span>AI Prototype</span></div><a class="project-link" href="https://eco-krimushiv.vercel.app" target="_blank" rel="noreferrer">View live project <i data-lucide="arrow-up-right"></i></a></div><figure class="project-preview"><img src="assets/projects/circular-ai.jpg" alt="Live screenshot of the CircularAI industrial waste marketplace" width="1440" height="900" loading="lazy"><figcaption>Live project <i data-lucide="arrow-up-right"></i></figcaption></figure></article>
+          <article class="project-card reveal"><div class="project-number">04</div><div class="project-content"><div class="project-kicker">AI FOR CYBERSECURITY</div><h3>Forensight AI</h3><p>An AI-assisted cybersecurity tool that supports digital forensic investigation by analyzing evidence and surfacing suspicious activity.</p><div class="project-tags"><span>AI</span><span>Cybersecurity</span><span>Digital Forensics</span></div></div><div class="project-art art-forensic"><i data-lucide="shield-check"></i><span>04</span></div></article>
+            </div>
+            <p class="project-story-cue"><span>Scroll to explore</span><span class="project-story-progress" role="progressbar" aria-label="Project showcase progress" aria-valuemin="0" aria-valuemax="100" aria-valuenow="0"><i></i></span><span class="project-story-count" aria-live="polite">01 / 04</span></p>
+          </div>
+        </div>
+        <h3 class="additional-title reveal">More projects</h3>
+        <div class="more-projects">
+          <article class="mini-project reveal"><i data-lucide="heart-pulse"></i><div><h4>LifeLink</h4><p>Offline-first blood and organ donation platform with AI blood scan verification, donor registry and eligibility checks.</p><small>Presented at Frostbyte Hackathon</small></div></article>
+          <article class="mini-project reveal"><i data-lucide="activity"></i><div><h4>VitaTrack</h4><p>Fitness web application built and deployed on Vercel.</p><a href="https://vita-track-orpin.vercel.app" target="_blank" rel="noreferrer">Open project ↗</a></div></article>
+          <article class="mini-project reveal"><i data-lucide="repeat-2"></i><div><h4>SwapSkills</h4><p>A web platform where students exchange skills through peer-to-peer collaboration.</p></div></article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section container" id="achievements">
+      <div class="section-heading reveal"><p class="eyebrow">05 / RECOGNITION</p><h2>Milestones & learning</h2></div>
+      <div class="recognition-grid">
+        <article class="recognition-card reveal"><i data-lucide="medal"></i><div><span class="recognition-type">NATIONAL RANKING</span><h3>8th Rank Across India</h3><p>Among 607 students · Vishleshan, IIM Raipur</p></div></article>
+        <article class="recognition-card reveal"><i data-lucide="brain-circuit"></i><div><span class="recognition-type">HACKATHON AWARD</span><h3>Best Use of AI or Data</h3><p>Origin Hackathon by Team Galene</p></div></article>
+        <article class="recognition-card reveal"><i data-lucide="trophy"></i><div><span class="recognition-type">HACKATHON PRIZE</span><h3>US$1,339 Prize</h3><p>Hack for Humanity · KrishiVseth</p></div></article>
+        <article class="recognition-card reveal"><i data-lucide="medal"></i><div><span class="recognition-type">DESIGN AWARD</span><h3>Design Excellence Award</h3><p>LifeLink · Innovation Challenge</p></div></article>
+        <article class="recognition-card reveal"><i data-lucide="sparkles"></i><div><span class="recognition-type">HACKATHON AWARD</span><h3>Design for Excellence Award</h3><p>Graphiques Hackathon</p></div></article>
+        <article class="recognition-card reveal"><i data-lucide="heart-pulse"></i><div><span class="recognition-type">HACKATHON RECOGNITION</span><h3>Participation & Completion</h3><p>Frostbyte Hackathon · LifeLink</p></div></article>
+        <article class="recognition-card reveal"><i data-lucide="sprout"></i><div><span class="recognition-type">HACKATHON RECOGNITION</span><h3>Participation & Completion</h3><p>Frostbyte Hackathon · KrishiVseth AI</p></div></article>
+        <article class="recognition-card reveal"><i data-lucide="medal"></i><div><span class="recognition-type">THIRD PRIZE</span><h3>Agni Ventura 2026 · Pitch Your Idea</h3><p>Team TechSpire · Agni College of Technology</p></div></article>
+      </div>
+    </section>
+
+    <section class="section section-alt" id="certifications"><div class="container">
+      <div class="section-heading reveal"><p class="eyebrow">06 / CERTIFICATIONS</p><h2>Learning, put into practice</h2><p class="section-intro">Certificate files can be added to <code>assets/certificates/</code> when available.</p></div>
+      <div class="cert-grid">
+        <article class="cert-card reveal"><i data-lucide="badge-check"></i><div><h3>Programming in Java</h3><p>NPTEL · 90%</p><a href="assets/certificates/nptel-programming-java-90.jpeg" target="_blank" rel="noreferrer">View certificate ↗</a></div></article>
+        <article class="cert-card reveal"><i data-lucide="badge-check"></i><div><h3>SQL – Basics (Standard)</h3><p>Skillrack · Aug 2025</p><a href="assets/certificates/skillrack-sql-basics.jpeg" target="_blank" rel="noreferrer">View certificate ↗</a></div></article>
+        <article class="cert-card reveal"><i data-lucide="badge-check"></i><div><h3>Python 3.x Programming</h3><p>Skillrack · Sep 2025</p><a href="assets/certificates/skillrack-python.jpeg" target="_blank" rel="noreferrer">View certificate ↗</a></div></article>
+        <article class="cert-card reveal"><i data-lucide="badge-check"></i><div><h3>C Programming</h3><p>Skillrack · certificate file not included</p></div></article>
+        <article class="cert-card reveal"><i data-lucide="badge-check"></i><div><h3>Data Structures in C</h3><p>Skillrack · certificate file not included</p></div></article>
+        <article class="cert-card reveal"><i data-lucide="badge-check"></i><div><h3>Java Programming for Beginners</h3><p>Simplilearn SkillUp · Aug 2025</p><a href="assets/certificates/simplilearn-java-programming.jpeg" target="_blank" rel="noreferrer">View certificate ↗</a></div></article>
+        <article class="cert-card reveal"><i data-lucide="badge-check"></i><div><h3>OOPs in Java</h3><p>Simplilearn SkillUp · Aug 2025</p><a href="assets/certificates/simplilearn-oops-in-java.jpeg" target="_blank" rel="noreferrer">View certificate ↗</a></div></article>
+        <article class="cert-card reveal"><i data-lucide="badge-check"></i><div><h3>Introduction to Data Science with R</h3><p>Simplilearn SkillUp · Sep 2026</p><a href="assets/certificates/simplilearn-r-programming.jpeg" target="_blank" rel="noreferrer">View certificate ↗</a></div></article>
+        <article class="cert-card reveal"><i data-lucide="badge-check"></i><div><h3>AI for Business Professionals</h3><p>HP LIFE · Aug 2025</p><a href="assets/certificates/hp-ai-for-business-professionals.jpeg" target="_blank" rel="noreferrer">View certificate ↗</a></div></article>
+        <article class="cert-card reveal"><i data-lucide="badge-check"></i><div><h3>Data Science & Analytics</h3><p>HP LIFE · Aug 2025</p><a href="assets/certificates/hp-data-science-analytics.jpeg" target="_blank" rel="noreferrer">View certificate ↗</a></div></article>
+        <article class="cert-card reveal"><i data-lucide="badge-check"></i><div><h3>AI for Beginners</h3><p>HP LIFE · Aug 2025</p><a href="assets/certificates/hp-ai-for-beginners.jpeg" target="_blank" rel="noreferrer">View certificate ↗</a></div></article>
+        <article class="cert-card reveal"><i data-lucide="badge-check"></i><div><h3>Introduction to Cybersecurity Awareness</h3><p>HP LIFE · Aug 2025</p><a href="assets/certificates/hp-cybersecurity-awareness.jpeg" target="_blank" rel="noreferrer">View certificate ↗</a></div></article>
+        <article class="cert-card reveal"><i data-lucide="badge-check"></i><div><h3>Introduction to Digital Business Skills</h3><p>HP LIFE · Aug 2025</p><a href="assets/certificates/hp-digital-business-skills.jpeg" target="_blank" rel="noreferrer">View certificate ↗</a></div></article>
+        <article class="cert-card reveal"><i data-lucide="badge-check"></i><div><h3>Cybersecurity Analyst Job Simulation</h3><p>Tata · Forage · Oct 2025</p><a href="assets/certificates/tata-forage-cybersecurity-simulation.jpeg" target="_blank" rel="noreferrer">View certificate ↗</a></div></article>
+        <article class="cert-card reveal"><i data-lucide="badge-check"></i><div><h3>Solutions Architecture Job Simulation</h3><p>AWS · Forage · Oct 2025</p><a href="assets/certificates/aws-solutions-architecture-simulation.jpeg" target="_blank" rel="noreferrer">View certificate ↗</a></div></article>
+        <article class="cert-card reveal"><i data-lucide="badge-check"></i><div><h3>Data Science Internship</h3><p>Big Bucks Innovation · Jun 2026</p><a href="assets/certificates/bigbucks-data-science-internship.jpeg" target="_blank" rel="noreferrer">View certificate ↗</a></div></article>
+        <article class="cert-card reveal"><i data-lucide="badge-check"></i><div><h3>UI/UX Internship</h3><p>Big Bucks Innovation · Dec 2025</p><a href="assets/certificates/bigbucks-uiux-internship.jpeg" target="_blank" rel="noreferrer">View certificate ↗</a></div></article>
+        <article class="cert-card reveal"><i data-lucide="badge-check"></i><div><h3>RISE Internship · UI/UX Design</h3><p>Tamizhan Skills · Dec 2025</p><a href="assets/certificates/tamizhan-skills-rise-uiux-internship.jpeg" target="_blank" rel="noreferrer">View certificate ↗</a></div></article>
+        <article class="cert-card reveal"><i data-lucide="badge-check"></i><div><h3>Agni Ventura 2026</h3><p>Team TechSpire · Third prize</p><a href="assets/certificates/agni-ventura-2026.jpeg" target="_blank" rel="noreferrer">View certificate ↗</a></div></article>
+        <article class="cert-card reveal"><i data-lucide="badge-check"></i><div><h3>Participation · Synergy ’25</h3><p>Neural.Net · IIIT Bangalore</p><a href="assets/certificates/synergy25-participation.jpeg" target="_blank" rel="noreferrer">View certificate ↗</a></div></article>
+        <article class="cert-card reveal"><i data-lucide="badge-check"></i><div><h3>MiniVerse Expo</h3><p>Team Hacker Minds · Participation</p><a href="assets/certificates/miniverse-expo-participation.jpeg" target="_blank" rel="noreferrer">View certificate ↗</a></div></article>
+        <article class="cert-card reveal"><i data-lucide="badge-check"></i><div><h3>TATA Crucible Campus Quiz 2025</h3><p>Participation certificate</p><a href="assets/certificates/tata-crucible-participation.jpeg" target="_blank" rel="noreferrer">View certificate ↗</a></div></article>
+        <article class="cert-card reveal"><i data-lucide="badge-check"></i><div><h3>CodeFest ’26 · Haxplore</h3><p>IIT (BHU), Varanasi · Participation</p><a href="assets/certificates/codefest26-participation.jpeg" target="_blank" rel="noreferrer">View certificate ↗</a></div></article>
+      </div>
+    </div></section>
+
+    <section class="section container" id="education"><div class="section-heading reveal"><p class="eyebrow">07 / EDUCATION & PROFILES</p><h2>Foundations and continued practice</h2></div>
+      <div class="education-grid">
+        <article class="education-card reveal"><span class="education-year">Expected 2028</span><h3>B.E. Computer Science and Engineering</h3><p>Agni College of Technology, Chennai · Pre-final year</p><strong>CGPA 8.72/10</strong></article>
+        <article class="education-card reveal"><span class="education-year">2024</span><h3>Class XII</h3><p>Christ King Girls Higher Secondary School, East Tambaram</p><strong>86%</strong></article>
+        <article class="education-card reveal"><span class="education-year">2022</span><h3>Class X</h3><p>Christ King Girls Higher Secondary School, East Tambaram</p><strong>90%</strong></article>
+      </div>
+      <div class="coding-links reveal"><a href="https://github.com/Vishali-05126" target="_blank" rel="noreferrer"><i data-lucide="code-2"></i> GitHub <span>View profile ↗</span></a><div><i data-lucide="code-2"></i> LeetCode <span>250+ problems solved · profile link not provided</span></div></div>
+    </section>
+
+    <section class="section contact-section" id="contact">
+      <div class="container contact-inner reveal">
+        <p class="eyebrow">08 / GET IN TOUCH</p>
+        <h2>Let's Build Something<br>Meaningful Together.</h2>
+        <p>I'm interested in software engineering internships and opportunities to build impactful products with great teams.</p>
+        <form id="contactForm" class="contact-form">
+          <label>Name<input name="name" autocomplete="name" required></label>
+          <label>Email<input name="email" type="email" autocomplete="email" required></label>
+          <label class="form-wide">Subject<input name="subject" required></label>
+          <label class="form-wide">Message<textarea name="message" rows="5" required></textarea></label>
+          <button class="button button-primary" type="submit">Prepare email <i data-lucide="send"></i></button>
+          <p class="form-note" id="formNote">This opens your email app with the message addressed to Vishali.</p>
+        </form>
+        <div class="contact-details">
+          <a href="mailto:vaishuvishali55@gmail.com"><i data-lucide="mail"></i> vaishuvishali55@gmail.com</a>
+          <a href="tel:+917695976079"><i data-lucide="phone"></i> +91 7695976079</a>
+          <a href="https://linkedin.com/in/vishali-p-224bb1314" target="_blank" rel="noreferrer"><i data-lucide="briefcase-business"></i> LinkedIn</a>
+          <a href="https://github.com/Vishali-05126" target="_blank" rel="noreferrer"><i data-lucide="code-2"></i> GitHub</a>
+          <span><i data-lucide="map-pin"></i> Chennai, Tamil Nadu, India</span>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer container"><a class="brand" href="#home">VISHALI<span>.</span></a><p>Designed & built with care by Vishali P. · <span id="year"></span></p><a href="#home" class="back-top">Back to top ↑</a></footer>
+  <script src="script.js?v=20261212-cinematic4"></script>
+</body>
+</html>
