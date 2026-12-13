@@ -21,9 +21,8 @@ The form validates its fields and opens the visitor's default email app with a m
 
 ## Publish with GitHub and Vercel
 
-1. Create an empty GitHub repository and copy its HTTPS URL.
-2. In this project folder, run `git init`, `git add .`, `git commit -m "Build Vishali portfolio"`, `git branch -M main`, `git remote add origin <repository-url>`, and `git push -u origin main`.
-3. In Vercel, choose **Add New → Project**, import that GitHub repository, and keep the framework preset as **Other** with no build command and no output directory.
-4. Deploy. For later updates, commit and push to `main`; Vercel will redeploy automatically.
+The repository keeps this site in the `frontend/` directory. From the repository root, commit and push updates with `git add frontend`, `git commit -m "Update portfolio"`, and `git push`.
+
+In Vercel, set **Root Directory** to `frontend`, use the **Other** framework preset, and leave the build command empty. This is a static site, so Vercel can serve `index.html` directly from that folder.
 
 Before publishing, verify the internship dates and project details. The LeetCode profile URL was not supplied, so the page shows the reported 250+ solved count without inventing a profile link.
