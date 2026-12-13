@@ -438,7 +438,7 @@ tiltTargets.forEach((card) => {
 });
 
 // Gentle scroll-linked depth.
-if (motionOK) {
+if (motionOK && !(window.gsap && window.ScrollTrigger)) {
   window.addEventListener("scroll", () => {
     document.querySelectorAll(".section-heading h2").forEach((heading) => {
       const rect = heading.getBoundingClientRect();
@@ -588,4 +588,52 @@ if (motionOK && experienceSection && timeline) {
   window.addEventListener("scroll", updateTimelineProgress, { passive: true });
   window.addEventListener("resize", updateTimelineProgress);
   updateTimelineProgress();
+}
+
+// GSAP adds section-specific depth motion when its CDN is available. The
+// existing CSS/IntersectionObserver animations remain the offline fallback.
+if (motionOK && window.gsap && window.ScrollTrigger) {
+  gsap.registerPlugin(ScrollTrigger);
+  const motionMedia = gsap.matchMedia();
+  motionMedia.add("(min-width: 701px)", () => {
+    gsap.utils.toArray(".skill-card").forEach((card, index) => {
+      gsap.fromTo(card.querySelector(".skill-icon"),
+        { rotateY: index % 2 ? 72 : -72, rotateZ: index % 2 ? -9 : 9, y: 22, scale: .72 },
+        { rotateY: 0, rotateZ: 0, y: 0, scale: 1, duration: .9, ease: "back.out(1.7)",
+          scrollTrigger: { trigger: card, start: "top 88%", once: true } });
+    });
+
+    gsap.utils.toArray(".timeline-item").forEach((item, index) => {
+      const marker = item.querySelector(".timeline-marker");
+      gsap.fromTo(marker, { scale: 0, rotate: index % 2 ? 135 : -135 },
+        { scale: 1, rotate: 0, duration: .7, ease: "back.out(2.4)",
+          scrollTrigger: { trigger: item, start: "top 86%", once: true } });
+      gsap.fromTo(item.querySelectorAll(".timeline-content li"),
+        { x: index % 2 ? 22 : -22, autoAlpha: 0 },
+        { x: 0, autoAlpha: 1, duration: .55, stagger: .1, ease: "power2.out",
+          scrollTrigger: { trigger: item, start: "top 84%", once: true } });
+    });
+
+    gsap.utils.toArray(".recognition-card").forEach((card, index) => {
+      gsap.fromTo(card.querySelector(":scope > svg"),
+        { rotateY: index % 2 ? 100 : -100, z: -36, scale: .68 },
+        { rotateY: 0, z: 0, scale: 1, duration: .8, ease: "back.out(1.9)",
+          scrollTrigger: { trigger: card, start: "top 88%", once: true } });
+    });
+
+    gsap.utils.toArray(".cert-card").forEach((card, index) => {
+      const preview = card.querySelector(".certificate-preview");
+      if (!preview) return;
+      gsap.fromTo(preview, { rotateY: index % 2 ? -24 : 24, scale: .82, x: index % 2 ? 18 : -18 },
+        { rotateY: 0, scale: 1, x: 0, duration: .85, ease: "power3.out",
+          scrollTrigger: { trigger: card, start: "top 90%", once: true } });
+    });
+
+    gsap.fromTo(".contact-inner h2", { y: 34, rotateX: 14, transformPerspective: 700, autoAlpha: .35 },
+      { y: 0, rotateX: 0, autoAlpha: 1, duration: 1, ease: "power3.out",
+        scrollTrigger: { trigger: ".contact-inner", start: "top 78%", once: true } });
+    gsap.fromTo(".contact-form label", { y: 18, autoAlpha: 0 },
+      { y: 0, autoAlpha: 1, duration: .55, stagger: .07, ease: "power2.out",
+        scrollTrigger: { trigger: ".contact-form", start: "top 88%", once: true } });
+  });
 }
